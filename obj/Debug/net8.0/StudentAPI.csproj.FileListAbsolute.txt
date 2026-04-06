@@ -1,0 +1,7 @@
+C:\Users\naush\source\repos\StudentAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\naush\source\repos\StudentAPI\obj\Debug\net8.0\StudentAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\naush\source\repos\StudentAPI\obj\Debug\net8.0\StudentAPI.AssemblyInfoInputs.cache
+C:\Users\naush\source\repos\StudentAPI\obj\Debug\net8.0\StudentAPI.AssemblyInfo.cs
+C:\Users\naush\source\repos\StudentAPI\obj\Debug\net8.0\StudentAPI.csproj.CoreCompileInputs.cache
+C:\Users\naush\source\repos\StudentAPI\obj\Debug\net8.0\StudentAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\naush\source\repos\StudentAPI\obj\Debug\net8.0\StudentAPI.csproj.AssemblyReference.cache
